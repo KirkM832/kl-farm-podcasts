@@ -1335,5 +1335,19 @@ AI Generated</itunes:summary>
       <itunes:duration>1933</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
+    <item>
+      <title>Dominoes: The Mill That Ate the World</title>
+      <description>Spinning machines, the cotton gin, King Cotton, and the starving mill workers of Manchester who chose freedom over bread.
+
+AI Generated</description>
+      <itunes:summary>Spinning machines, the cotton gin, King Cotton, and the starving mill workers of Manchester who chose freedom over bread.
+
+AI Generated</itunes:summary>
+      <guid isPermaLink="false">ep-398a2519-1d2c-4989-9c5f-1db764e7e072</guid>
+      <pubDate>Sun, 29 Nov 2026 13:34:46 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1258569844016700/303f3fe1-4139-4551-8d5a-5b06b43d6b72/ep-398a2519-1d2c-4989-9c5f-1db764e7e072.mp3" length="14340414" type="audio/mpeg" />
+      <itunes:duration>1790</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
   </channel>
 </rss>
