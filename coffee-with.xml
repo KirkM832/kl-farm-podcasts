@@ -799,8 +799,22 @@ AI Generated</description>
 AI Generated</itunes:summary>
       <guid isPermaLink="false">ep-d3051c89-6738-4832-a33e-fbc12fb32fd6</guid>
       <pubDate>Sun, 29 Nov 2026 14:29:46 +0000</pubDate>
-      <enclosure url="https://muse.ai/podcasts/media/1258569844016700/8b2d435e-55fe-4b9e-a0a7-c5c86c842357/ep-d3051c89-6738-4832-a33e-fbc12fb32fd6.mp3" length="10355454" type="audio/mpeg" />
+      <enclosure url="https://archive.org/download/kl-farm-coffee-with/ep-d3051c89-6738-4832-a33e-fbc12fb32fd6.mp3" length="10355454" type="audio/mpeg" />
       <itunes:duration>1292</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Coffee With Queen Elizabeth II</title>
+      <description>Ellis sits down with Queen Elizabeth II — the ATS mechanic, the treehouse in Kenya, the televised coronation, Philip and 'my strength and stay', Aberfan, the Diana broadcast, the corgis, the handbag signals, and the one complaint she will admit to. Plus a mystery teaser for tomorrow's guest.
+
+AI Generated</description>
+      <itunes:summary>Ellis sits down with Queen Elizabeth II — the ATS mechanic, the treehouse in Kenya, the televised coronation, Philip and 'my strength and stay', Aberfan, the Diana broadcast, the corgis, the handbag signals, and the one complaint she will admit to. Plus a mystery teaser for tomorrow's guest.
+
+AI Generated</itunes:summary>
+      <guid isPermaLink="false">ep-2aeec16f-ba0f-42ae-962b-9afc0f9ed8ac</guid>
+      <pubDate>Mon, 30 Nov 2026 14:36:24 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1258569844016700/8b2d435e-55fe-4b9e-a0a7-c5c86c842357/ep-2aeec16f-ba0f-42ae-962b-9afc0f9ed8ac.mp3" length="12013182" type="audio/mpeg" />
+      <itunes:duration>1499</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>

@@ -1331,7 +1331,7 @@ AI Generated</description>
 AI Generated</itunes:summary>
       <guid isPermaLink="false">ep-146562b7-180a-4d74-ba69-aeb362490a23</guid>
       <pubDate>Sat, 28 Nov 2026 13:28:24 +0000</pubDate>
-      <enclosure url="https://muse.ai/podcasts/media/1258569844016700/303f3fe1-4139-4551-8d5a-5b06b43d6b72/ep-146562b7-180a-4d74-ba69-aeb362490a23.mp3" length="15485886" type="audio/mpeg" />
+      <enclosure url="https://archive.org/download/kl-farm-today-with-kirk/ep-146562b7-180a-4d74-ba69-aeb362490a23.mp3" length="15485886" type="audio/mpeg" />
       <itunes:duration>1933</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
@@ -1345,8 +1345,22 @@ AI Generated</description>
 AI Generated</itunes:summary>
       <guid isPermaLink="false">ep-398a2519-1d2c-4989-9c5f-1db764e7e072</guid>
       <pubDate>Sun, 29 Nov 2026 13:34:46 +0000</pubDate>
-      <enclosure url="https://muse.ai/podcasts/media/1258569844016700/303f3fe1-4139-4551-8d5a-5b06b43d6b72/ep-398a2519-1d2c-4989-9c5f-1db764e7e072.mp3" length="14340414" type="audio/mpeg" />
+      <enclosure url="https://archive.org/download/kl-farm-today-with-kirk/ep-398a2519-1d2c-4989-9c5f-1db764e7e072.mp3" length="14340414" type="audio/mpeg" />
       <itunes:duration>1790</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Dominoes: The Shirt on Your Back</title>
+      <description>The cotton finale: the boll weevil, the mechanical picker, the sea that died for a desert cotton field, and who made your shirt.
+
+AI Generated</description>
+      <itunes:summary>The cotton finale: the boll weevil, the mechanical picker, the sea that died for a desert cotton field, and who made your shirt.
+
+AI Generated</itunes:summary>
+      <guid isPermaLink="false">ep-f0ba4a70-2649-4c13-8217-c0943b759832</guid>
+      <pubDate>Mon, 30 Nov 2026 13:39:54 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1258569844016700/303f3fe1-4139-4551-8d5a-5b06b43d6b72/ep-f0ba4a70-2649-4c13-8217-c0943b759832.mp3" length="14052798" type="audio/mpeg" />
+      <itunes:duration>1754</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
