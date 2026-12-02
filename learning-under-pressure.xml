@@ -593,5 +593,19 @@ AI Generated</itunes:summary>
       <itunes:duration>309</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
+    <item>
+      <title>Learning Under Pressure: December Deep Dive — When the Emergency Isn't in the Chamber</title>
+      <description>The monthly deep dive for wound and hyperbaric center staff: what to do when someone collapses in the waiting room or a fragile patient goes unresponsive during a wound assessment.
+
+AI Generated</description>
+      <itunes:summary>The monthly deep dive for wound and hyperbaric center staff: what to do when someone collapses in the waiting room or a fragile patient goes unresponsive during a wound assessment.
+
+AI Generated</itunes:summary>
+      <guid isPermaLink="false">ep-c9c167e2-e547-4f55-8eed-f17698be95be</guid>
+      <pubDate>Tue, 01 Dec 2026 11:06:40 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1258569844016700/0087914e-9832-4aeb-931c-e2c0d4949232/ep-c9c167e2-e547-4f55-8eed-f17698be95be.mp3" length="9209598" type="audio/mpeg" />
+      <itunes:duration>1148</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
   </channel>
 </rss>

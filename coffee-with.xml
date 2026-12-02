@@ -813,8 +813,22 @@ AI Generated</description>
 AI Generated</itunes:summary>
       <guid isPermaLink="false">ep-2aeec16f-ba0f-42ae-962b-9afc0f9ed8ac</guid>
       <pubDate>Mon, 30 Nov 2026 14:36:24 +0000</pubDate>
-      <enclosure url="https://muse.ai/podcasts/media/1258569844016700/8b2d435e-55fe-4b9e-a0a7-c5c86c842357/ep-2aeec16f-ba0f-42ae-962b-9afc0f9ed8ac.mp3" length="12013182" type="audio/mpeg" />
+      <enclosure url="https://archive.org/download/kl-farm-coffee-with/ep-2aeec16f-ba0f-42ae-962b-9afc0f9ed8ac.mp3" length="12013182" type="audio/mpeg" />
       <itunes:duration>1499</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Coffee With Willie Nelson</title>
+      <description>Ellis sits down with Willie Nelson: the Nashville songwriting years, Trigger and the hole in it, the house fire, On the Road Again on a barf bag, the IRS, Farm Aid, the Highwaymen, and what he never got to say to his son Billy. Ends with a mystery teaser for Paul McCartney.
+
+AI Generated</description>
+      <itunes:summary>Ellis sits down with Willie Nelson: the Nashville songwriting years, Trigger and the hole in it, the house fire, On the Road Again on a barf bag, the IRS, Farm Aid, the Highwaymen, and what he never got to say to his son Billy. Ends with a mystery teaser for Paul McCartney.
+
+AI Generated</itunes:summary>
+      <guid isPermaLink="false">ep-21aa3e8e-1c46-4bed-b575-ad52628474b3</guid>
+      <pubDate>Tue, 01 Dec 2026 14:33:05 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1258569844016700/8b2d435e-55fe-4b9e-a0a7-c5c86c842357/ep-21aa3e8e-1c46-4bed-b575-ad52628474b3.mp3" length="9216702" type="audio/mpeg" />
+      <itunes:duration>1149</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
