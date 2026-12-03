@@ -1373,8 +1373,22 @@ AI Generated</description>
 AI Generated</itunes:summary>
       <guid isPermaLink="false">ep-83eb7dd4-020a-42d3-a9d3-eee97324c97a</guid>
       <pubDate>Tue, 01 Dec 2026 13:31:35 +0000</pubDate>
-      <enclosure url="https://muse.ai/podcasts/media/1258569844016700/303f3fe1-4139-4551-8d5a-5b06b43d6b72/ep-83eb7dd4-020a-42d3-a9d3-eee97324c97a.mp3" length="14050686" type="audio/mpeg" />
+      <enclosure url="https://archive.org/download/kl-farm-today-with-kirk/ep-83eb7dd4-020a-42d3-a9d3-eee97324c97a.mp3" length="14050686" type="audio/mpeg" />
       <itunes:duration>1754</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Dominoes: The Loaf That Built Empires</title>
+      <description>Rome, the grain ships, the free bread, and the day the ships stopped coming — wheat becomes politics, and then it unbuilds an empire.
+
+AI Generated</description>
+      <itunes:summary>Rome, the grain ships, the free bread, and the day the ships stopped coming — wheat becomes politics, and then it unbuilds an empire.
+
+AI Generated</itunes:summary>
+      <guid isPermaLink="false">ep-fd6711d8-65a9-4458-8a25-85a1eafbd36c</guid>
+      <pubDate>Wed, 02 Dec 2026 13:35:20 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1258569844016700/303f3fe1-4139-4551-8d5a-5b06b43d6b72/ep-fd6711d8-65a9-4458-8a25-85a1eafbd36c.mp3" length="16546878" type="audio/mpeg" />
+      <itunes:duration>2066</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>

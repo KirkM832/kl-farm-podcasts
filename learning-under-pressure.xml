@@ -603,8 +603,22 @@ AI Generated</description>
 AI Generated</itunes:summary>
       <guid isPermaLink="false">ep-c9c167e2-e547-4f55-8eed-f17698be95be</guid>
       <pubDate>Tue, 01 Dec 2026 11:06:40 +0000</pubDate>
-      <enclosure url="https://muse.ai/podcasts/media/1258569844016700/0087914e-9832-4aeb-931c-e2c0d4949232/ep-c9c167e2-e547-4f55-8eed-f17698be95be.mp3" length="9209598" type="audio/mpeg" />
+      <enclosure url="https://archive.org/download/kl-farm-learning-under-pressure/ep-c9c167e2-e547-4f55-8eed-f17698be95be.mp3" length="9209598" type="audio/mpeg" />
       <itunes:duration>1148</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Learning Under Pressure: Check It Before You Seal It</title>
+      <description>The pre-dive checklist: what the team checks before the chamber door seals, and why each check earns its spot.
+
+AI Generated</description>
+      <itunes:summary>The pre-dive checklist: what the team checks before the chamber door seals, and why each check earns its spot.
+
+AI Generated</itunes:summary>
+      <guid isPermaLink="false">ep-eb6292dc-0974-4702-a51a-46659e30c03f</guid>
+      <pubDate>Wed, 02 Dec 2026 11:34:25 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1258569844016700/0087914e-9832-4aeb-931c-e2c0d4949232/ep-eb6292dc-0974-4702-a51a-46659e30c03f.mp3" length="5657982" type="audio/mpeg" />
+      <itunes:duration>352</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
