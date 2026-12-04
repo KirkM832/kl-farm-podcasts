@@ -845,5 +845,33 @@ AI Generated</itunes:summary>
       <itunes:duration>1360</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
+    <item>
+      <title>Coffee With Tom Hanks</title>
+      <description>Ellis sits down with Tom Hanks — Cleveland theatre, Big, Forrest Gump, Philadelphia, Apollo 13, Woody, Wilson the volleyball, and two hundred and fifty typewriters. Plus a mystery teaser for tomorrow's guest.
+
+AI Generated</description>
+      <itunes:summary>Ellis sits down with Tom Hanks — Cleveland theatre, Big, Forrest Gump, Philadelphia, Apollo 13, Woody, Wilson the volleyball, and two hundred and fifty typewriters. Plus a mystery teaser for tomorrow's guest.
+
+AI Generated</itunes:summary>
+      <guid isPermaLink="false">ep-c6c4e63a-e15b-45b5-a800-64f3ccf7a0a3</guid>
+      <pubDate>Thu, 03 Dec 2026 14:45:36 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1258569844016700/8b2d435e-55fe-4b9e-a0a7-c5c86c842357/ep-c6c4e63a-e15b-45b5-a800-64f3ccf7a0a3.mp3" length="15288702" type="audio/mpeg" />
+      <itunes:duration>1272</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Coffee With Serena Williams</title>
+      <description>Ellis sits down for coffee with Serena Williams: the 2026 comeback at forty-four, the seventy-eight-page plan, Compton, twenty-three majors, the catsuit, and the serve. An imagined conversation grounded in the historical record.
+
+AI Generated</description>
+      <itunes:summary>Ellis sits down for coffee with Serena Williams: the 2026 comeback at forty-four, the seventy-eight-page plan, Compton, twenty-three majors, the catsuit, and the serve. An imagined conversation grounded in the historical record.
+
+AI Generated</itunes:summary>
+      <guid isPermaLink="false">ep-07fc0ad4-13a3-4b35-9689-9eb4b657f0b2</guid>
+      <pubDate>Fri, 04 Dec 2026 14:30:02 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1258569844016700/8b2d435e-55fe-4b9e-a0a7-c5c86c842357/ep-07fc0ad4-13a3-4b35-9689-9eb4b657f0b2.mp3" length="15955422" type="audio/mpeg" />
+      <itunes:duration>1327</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
   </channel>
 </rss>
