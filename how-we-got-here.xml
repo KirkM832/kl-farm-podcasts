@@ -96,5 +96,19 @@ AI Generated</itunes:summary>
       <itunes:duration>3237</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
+    <item>
+      <title>How We Got Here: The Apprentice of Mainz</title>
+      <description>Walt and Peter Schoeffer, a young Paris-trained scribe turned printer's apprentice, tell the story of Gutenberg's workshop in Mainz and the machine that learned to make books, c. 1450-1455.
+
+AI Generated</description>
+      <itunes:summary>Walt and Peter Schoeffer, a young Paris-trained scribe turned printer's apprentice, tell the story of Gutenberg's workshop in Mainz and the machine that learned to make books, c. 1450-1455.
+
+AI Generated</itunes:summary>
+      <guid isPermaLink="false">ep-03c41ee7-7b59-4be6-867c-3b36ae334b62</guid>
+      <pubDate>Sat, 05 Dec 2026 12:27:04 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1258569844016700/ee409064-da3e-48f3-97e5-7d88c99f7e4e/ep-03c41ee7-7b59-4be6-867c-3b36ae334b62.mp3" length="27727525" type="audio/mpeg" />
+      <itunes:duration>3401</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
   </channel>
 </rss>
