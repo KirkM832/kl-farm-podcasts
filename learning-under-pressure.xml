@@ -621,5 +621,19 @@ AI Generated</itunes:summary>
       <itunes:duration>352</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
+    <item>
+      <title>Learning Under Pressure: When the Code Is Inside the Chamber</title>
+      <description>What to do when a patient goes into cardiac arrest inside a monoplace hyperbaric chamber — and why the rescue happens outside the tube.
+
+AI Generated</description>
+      <itunes:summary>What to do when a patient goes into cardiac arrest inside a monoplace hyperbaric chamber — and why the rescue happens outside the tube.
+
+AI Generated</itunes:summary>
+      <guid isPermaLink="false">ep-32b1d4bf-6193-4a5d-8151-11e767fd108f</guid>
+      <pubDate>Wed, 09 Dec 2026 11:33:12 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1258569844016700/0087914e-9832-4aeb-931c-e2c0d4949232/ep-32b1d4bf-6193-4a5d-8151-11e767fd108f.mp3" length="4755582" type="audio/mpeg" />
+      <itunes:duration>295</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
   </channel>
 </rss>

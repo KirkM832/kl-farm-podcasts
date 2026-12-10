@@ -114,5 +114,19 @@ AI Generated</itunes:summary>
       <itunes:duration>2980</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
+    <item>
+      <title>One Damn Thing After Another: The Ghost Patients</title>
+      <description>Five hundred thirty-six thousand patients who never existed. Seven hundred thirty million dollars in premiums. And a fraud machine that has been running since the day Medicare opened its doors. Why does health care fraud keep coming back?
+
+AI Generated</description>
+      <itunes:summary>Five hundred thirty-six thousand patients who never existed. Seven hundred thirty million dollars in premiums. And a fraud machine that has been running since the day Medicare opened its doors. Why does health care fraud keep coming back?
+
+AI Generated</itunes:summary>
+      <guid isPermaLink="false">ep-24a604ed-8ab9-4fa1-8299-eac6dd6f5b62</guid>
+      <pubDate>Wed, 09 Dec 2026 12:11:20 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1258569844016700/4557e744-8f50-4930-a7c2-0ec2a86a1b7a/ep-24a604ed-8ab9-4fa1-8299-eac6dd6f5b62.mp3" length="27442021" type="audio/mpeg" />
+      <itunes:duration>3229</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
   </channel>
 </rss>
